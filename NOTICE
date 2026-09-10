@@ -1,42 +1,16 @@
 VERTAMA Releases — NOTICE
 =========================
 
-This repository distributes two kinds of artifact. They are not covered
-by the same terms, and which kind an artifact is can be read from the
-section describing it in the README.
-
-VERTAMA products
-----------------
-
-Build artifacts of software developed by VERTAMA GmbH are proprietary.
-They are made available here so that authorised operators can download
-and install them; redistribution, reverse-engineering, and commercial
-sublicensing are not permitted without a prior written agreement with
-VERTAMA GmbH.
-
-Third-party artifacts
----------------------
-
-Some artifacts are open-source software written by others, republished
-here unmodified for the convenience of our clients and our own
-deployments — typically because the upstream project publishes source
-but no ready-to-run build.
-
-VERTAMA GmbH claims no rights in these. Each remains governed by its own
-upstream license, which is distributed with the artifact and named in
-the README section describing it. Nothing in this NOTICE limits the
-rights those licenses grant, and republication here implies no warranty
-or support commitment from VERTAMA GmbH beyond what the upstream license
-provides.
-
-About this NOTICE
------------------
+The artifacts distributed from this repository are proprietary software
+of VERTAMA GmbH. They are made available here so that authorised
+operators can download and install them; redistribution, reverse-
+engineering, and commercial sublicensing are not permitted without a
+prior written agreement with VERTAMA GmbH.
 
 This NOTICE is not itself a software license. It exists to make the
-status of each artifact unambiguous at the point of download. For
-VERTAMA products the operative license terms are part of that product's
-accompanying documentation (the operator manual shipped with the binary,
-or the public product documentation). For third-party artifacts they are
-the upstream license, unchanged.
+proprietary status of the artifacts unambiguous at the point of
+download. The operative license terms for each product are part of
+that product's accompanying documentation (the operator manual shipped
+with the binary, or the public product documentation).
 
 Contact: <https://www.vertama.com/>
